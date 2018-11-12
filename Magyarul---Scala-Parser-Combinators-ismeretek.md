@@ -1,3 +1,9 @@
+```scala
+object MyParser extends JavaTokenParsers {
+...
+}
+```
+
 ~
 |
 rep, repsep
