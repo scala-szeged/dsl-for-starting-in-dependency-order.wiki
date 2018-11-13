@@ -40,26 +40,32 @@
   35          StartDslData(null, null)
   36      }
   37  
-  38      def file = """[\w\.\-/]+""".r
-  39  
-  40      def resourcePath = "resource" ~ "path" ~ ":" ~> file ^^ {
-  41        f => ResourcePath(f)
-  42      }
-  43  
-  44      def projectName = "project" ~ "name" ~ ":" ~> "[a-z0-9-]+".r ^^ {
-  45        pn => ProjectName(pn)
-  46      }
-  47  
-  48      def dsl = resourcePath ~ projectName ^^ {
-  49        case resourcePath ~ projectName => StartDslData(resourcePath, projectName)
-  50      }
-  51  
-  52    }
-  53  } 
+  38      def dsl = resourcePath ~ projectName ^^ {
+  39        case resourcePath ~ projectName => StartDslData(resourcePath, projectName)
+  40      }
+  41  
+  42      def resourcePath = "resource" ~ "path" ~ ":" ~> file ^^ {
+  43        f => ResourcePath(f)
+  44      }
+  45  
+  46      def projectName = "project" ~ "name" ~ ":" ~> "[a-z0-9-]+".r ^^ {
+  47        pn => ProjectName(pn)
+  48      }
+  49  
+  50      def file = """[\w\.\-/]+""".r
+  51    }
+  52  }
 ```
 
 # Magyarázat
 
 9. és 7. sor: main metódus, a belépési pont és az őt definiáló modul
-11 - 17 sor: A DSL szövege, amit parse -olni fogunk.
-21 - 22 sor: a MyParser.parse metódussal elvégeztetjük a parse -olást és kiiratjuk az eredményt a konzolra.
+
+11 - 17 sor: A DSL szövege, amit parse -olni fogunk
+
+21 - 22 sor: a MyParser.parse metódussal elvégeztetjük a parse -olást és kiiratjuk az eredményt a konzolra
+
+26. sor: a MyParser nevű modul, amely a parser-eket tartalmazza és leszármazik a JavaTokenParsers -ből
+
+28 - 36 sor: a parse metódus amely hasznos módon írja ki az esetleges hibákat
+
