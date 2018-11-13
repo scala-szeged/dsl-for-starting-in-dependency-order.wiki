@@ -1,3 +1,5 @@
+Ez a kiinduló forráskód. A hozzátartozó magyarázatot lásd a kód után.
+
 ```scala
    4  case class StartDslData(resourcePath: ResourcePath, projectName: ProjectName)
    5  ...                         
