@@ -35,7 +35,7 @@
   84        case NoSuccess(msg, next) =>
   85          println(msg)
   86          println(next)
-  87          StartDslData(null, null, Nil, Nil, null, null)
+  87          StartDslData(null, null)
   88      }
   89  
   90      def resourcePath = "resource" ~ "path" ~ ":" ~> log(file)("res p. file") ^^ {
