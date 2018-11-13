@@ -38,7 +38,7 @@
   87          StartDslData(null, null)
   88      }
   89  
-  90      def resourcePath = "resource" ~ "path" ~ ":" ~> log(file)("res p. file") ^^ {
+  90      def resourcePath = "resource" ~ "path" ~ ":" ~> file ^^ {
   91        f => ResourcePath(f)
   92      }
   93      ...  
