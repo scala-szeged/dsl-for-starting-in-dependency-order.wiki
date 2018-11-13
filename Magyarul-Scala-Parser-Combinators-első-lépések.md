@@ -1,7 +1,9 @@
-Ez a működőképes kiinduló forráskód. A hozzátartozó magyarázatot lásd a kód után.
+# Működőképes kiinduló forráskód
+
+ A hozzátartozó magyarázatot lásd a kód után.
 
 ```scala
-     1  import scala.util.parsing.combinator.JavaTokenParsers
+   1  import scala.util.parsing.combinator.JavaTokenParsers
    2  
    3  case class StartDslData(resourcePath: ResourcePath, projectName: ProjectName)
    4  case class ResourcePath(s: String)
@@ -55,3 +57,9 @@ Ez a működőképes kiinduló forráskód. A hozzátartozó magyarázatot lásd
   52    }
   53  } 
 ```
+
+# Magyarázat
+
+9. és 7. sor: main metódus, a belépési pont és az őt definiáló modul
+11 - 17 sor: A DSL szövege, amit parse -olni fogunk.
+21 - 22 sor: a MyParser.parse metódussal elvégeztetjük a parse -olást és kiiratjuk az eredményt a konzolra.
