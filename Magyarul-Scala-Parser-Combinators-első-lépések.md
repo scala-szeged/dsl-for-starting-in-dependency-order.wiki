@@ -75,7 +75,7 @@
 
 46 sor: A "[a-z0-9-]+".r formában leírt parser egy reguláris kifejezés segítségével fog parse-olni, ezért végződik .r -re.
 
-50 sor: A """[\w\.\-/]+""".r reguláris kifejezéssel leírt parser minden szó (word, ezért \w) alkotására alkalmas karaktert elfogad.
+50 sor, file nevű parser: A """[\w\.\-/]+""".r reguláris kifejezéssel leírt parser minden szó (word, ezért \w) alkotására alkalmas karaktert elfogad.
 
 # További részletek
 
